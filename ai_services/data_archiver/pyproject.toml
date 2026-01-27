@@ -1,0 +1,21 @@
+[project]
+name = "data-archiver"
+version = "0.1.0"
+description = "Data archiving service for Milvus and MySQL"
+requires-python = ">=3.9"
+dependencies = [
+    "pymilvus>=2.3.0",
+    "sqlalchemy>=2.0.0",
+    "mysql-connector-python>=8.0.0",
+    "typer",
+    "tqdm",
+    "numpy",
+    "python-dotenv",
+    "fastapi",
+    "uvicorn[standard]",
+    "redis"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

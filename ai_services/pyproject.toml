@@ -1,0 +1,9 @@
+[project]
+name = "ai-services-root"
+version = "0.1.0"
+description = "Librarian AI Services Workspace"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.uv.workspace]
+members = ["video_splitter", "vision_analyzer", "data_archiver"]

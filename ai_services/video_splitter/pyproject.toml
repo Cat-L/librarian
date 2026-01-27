@@ -1,0 +1,17 @@
+[project]
+name = "video-splitter"
+version = "0.1.0"
+description = "Video scene detection and frame extraction service"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+    "scenedetect[opencv]",
+    "tqdm",
+    "typer",
+    "fastapi",
+    "uvicorn[standard]",
+    "redis",
+    "python-dotenv"
+]
+

@@ -1,0 +1,23 @@
+[project]
+name = "vision-analyzer"
+version = "0.1.0"
+description = "AI vision analysis service for feature extraction"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchvision",
+    "transformers",
+    "pillow",
+    "numpy",
+    "ultralytics",
+    "typer",
+    "tqdm",
+    "fastapi",
+    "uvicorn[standard]",
+    "redis",
+    "python-dotenv"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
